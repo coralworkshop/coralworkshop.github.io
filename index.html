@@ -11,6 +11,12 @@
 <meta property="og:title" content="CoRAL 2026: Control, Robotics, Autonomy and Learning">
 <meta property="og:description" content="A three-day workshop bringing together researchers across control theory, robotics and machine learning.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://coralworkshop.github.io/">
+<meta property="og:image" content="https://coralworkshop.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CoRAL: Control, Robotics, Autonomy, Learning. IISc, Bengaluru">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -75,7 +81,7 @@
   .navlinks a:hover { color: var(--link); text-decoration: none; }
 
   /* ---------- hero ---------- */
-  header.hero { padding: 88px 0 76px; border-bottom: 1px solid var(--line); }
+  header.hero { padding: 0 0 76px; border-bottom: 1px solid var(--line); }
   .eyebrow {
     display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: 0.15em;
     text-transform: uppercase; color: var(--ink);
@@ -90,6 +96,8 @@
     font-size: clamp(16px, 4vw, 30px); font-weight: 600; letter-spacing: -0.02em;
     margin: 0 0 22px; line-height: 1.28; text-wrap: balance;
   }
+  .title-banner { margin: 0 0 56px; line-height: 0; background: #2C3350; }
+  .title-banner img { display: block; width: 100%; max-width: 1170px; height: auto; margin: 0 auto; }
   .lede { font-size: 17px; margin: 0 0 32px; }
   .facts { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-bottom: 34px; }
   .fact { display: flex; align-items: center; gap: 9px; font-size: 15px; font-weight: 600; }
@@ -188,6 +196,8 @@
     min-height: 168px; padding: 32px; background: #fff;
     border: 1px solid var(--line); border-radius: var(--radius);
   }
+  a.sponsor { transition: border-color .15s, box-shadow .15s; }
+  a.sponsor:hover { border-color: var(--link); box-shadow: 0 2px 10px rgba(0,0,0,.06); }
   .sponsor img { width: auto; height: auto; max-height: 102px; max-width: min(100%, 420px); }
   .tier.platinum, .tier.gold { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   @media (max-width: 700px) {
@@ -261,6 +271,7 @@
 </nav>
 
 <header class="hero" id="top">
+  <div class="title-banner"><img src="assets/coral-banner.jpg" alt="CoRAL logo" width="1170" height="509"></div>
   <div class="wrap">
     <span class="eyebrow">Workshop &middot; 3&ndash;5 December 2026</span>
     <h1 class="title">CoRAL</h1>
@@ -277,7 +288,7 @@
       </span>
       <span class="fact">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-        TCS Smart X Hub, IISc, Bengaluru
+        TCS Smart X Hub, <a href="https://www.iisc.ac.in/" target="_blank" rel="noopener">IISc, Bengaluru</a>
       </span>
     </div>
     <div class="cta">
@@ -302,8 +313,8 @@
           present theirs.
         </p>
         <p>
-          The workshop is hosted by the Department of Cyber-Physical Systems at IISc,
-          Bengaluru, with a steering committee of faculty from IITs and other institutes
+          The workshop is hosted by the <a href="https://cps.iisc.ac.in/" target="_blank" rel="noopener">Department of Cyber-Physical Systems</a> at <a href="https://www.iisc.ac.in/" target="_blank" rel="noopener">IISc,
+          Bengaluru</a>, with a steering committee of faculty from IITs and other institutes
           across India. Attendance is by invitation only, as seating at the venue is limited. There
           is no fee for invited participants.
         </p>
@@ -559,112 +570,112 @@
         <div class="person">
           <img src="assets/people/ravi_banavar.jpg" alt="Prof. Ravi N. Banavar" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Ravi N. Banavar</h3>
+            <h3><a href="https://sites.google.com/view/ravibanavar/home" target="_blank" rel="noopener">Prof. Ravi N. Banavar</a></h3>
             <p class="role">IIT Bombay</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/shubhendu_bhasin.jpg" alt="Prof. Shubhendu Bhasin" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Shubhendu Bhasin</h3>
+            <h3><a href="https://ee.iitd.ac.in/faculty/shubhendu-bhasin" target="_blank" rel="noopener">Prof. Shubhendu Bhasin</a></h3>
             <p class="role">IIT Delhi</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/arun_mahindrakar.jpg" alt="Prof. Arun D. Mahindrakar" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Arun D. Mahindrakar</h3>
+            <h3><a href="https://ee.iitm.ac.in/arun_dm/" target="_blank" rel="noopener">Prof. Arun D. Mahindrakar</a></h3>
             <p class="role">IIT Madras</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/rachel_kalaimani.jpg" alt="Prof. Rachel Kalpana Kalaimani" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Rachel Kalpana Kalaimani</h3>
+            <h3><a href="https://www.ee.iitm.ac.in/rachel/" target="_blank" rel="noopener">Prof. Rachel Kalpana Kalaimani</a></h3>
             <p class="role">IIT Madras</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/ramkrishna_pasumarthy.jpg" alt="Prof. Ramkrishna Pasumarthy" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Ramkrishna Pasumarthy</h3>
+            <h3><a href="https://wsai.iitm.ac.in/faculty/ramkrishna-pasumarthy/" target="_blank" rel="noopener">Prof. Ramkrishna Pasumarthy</a></h3>
             <p class="role">IIT Madras</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/soumya_ranjan_sahoo.jpg" alt="Prof. Soumya Ranjan Sahoo" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Soumya Ranjan Sahoo</h3>
+            <h3><a href="https://www.iitk.ac.in/soumya-ranjan-sahoo" target="_blank" rel="noopener">Prof. Soumya Ranjan Sahoo</a></h3>
             <p class="role">IIT Kanpur</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/abhilash_patel.jpg" alt="Prof. Abhilash Patel" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Abhilash Patel</h3>
+            <h3><a href="https://www.iitk.ac.in/abhilash-patel" target="_blank" rel="noopener">Prof. Abhilash Patel</a></h3>
             <p class="role">IIT Kanpur</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/harish_pm.jpg" alt="Prof. Harish P. M." width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Harish P. M.</h3>
+            <h3><a href="https://iitgn.ac.in/faculty/me/6-harish" target="_blank" rel="noopener">Prof. Harish P. M.</a></h3>
             <p class="role">IIT Gandhinagar</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/madhu_vadali.jpg" alt="Prof. Madhu Vadali" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Madhu Vadali</h3>
+            <h3><a href="https://iitgn.ac.in/faculty/me/9-madhu" target="_blank" rel="noopener">Prof. Madhu Vadali</a></h3>
             <p class="role">IIT Gandhinagar</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/tushar_jain.jpg" alt="Prof. Tushar Jain" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Tushar Jain</h3>
+            <h3><a href="https://faculty.iitmandi.ac.in/~tushar/" target="_blank" rel="noopener">Prof. Tushar Jain</a></h3>
             <p class="role">IIT Mandi</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/padmini_singh.jpg" alt="Prof. Padmini Singh" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Padmini Singh</h3>
+            <h3><a href="https://www.iitjammu.ac.in/faculty/~padminisingh" target="_blank" rel="noopener">Prof. Padmini Singh</a></h3>
             <p class="role">IIT Jammu</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/jayaram_valluru.jpg" alt="Prof. Jayaram Valluru" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Jayaram Valluru</h3>
+            <h3><a href="https://www.iitrpr.ac.in/chemical/People/faculty/jayaram.php" target="_blank" rel="noopener">Prof. Jayaram Valluru</a></h3>
             <p class="role">IIT Ropar</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/sandeep_manjanna.jpg" alt="Prof. Sandeep Manjanna" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Sandeep Manjanna</h3>
+            <h3><a href="https://plaksha.edu.in/faculty/sandeep-manjanna" target="_blank" rel="noopener">Prof. Sandeep Manjanna</a></h3>
             <p class="role">Plaksha University</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/deepan_muthirayan.jpg" alt="Prof. Deepan Muthirayan" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Deepan Muthirayan</h3>
+            <h3><a href="https://plaksha.edu.in/faculty/deepan-muthirayan" target="_blank" rel="noopener">Prof. Deepan Muthirayan</a></h3>
             <p class="role">Plaksha University</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/shashank_tamaskar.jpg" alt="Prof. Shashank Tamaskar" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Shashank Tamaskar</h3>
+            <h3><a href="https://plaksha.edu.in/faculty/shashank-tamaskar" target="_blank" rel="noopener">Prof. Shashank Tamaskar</a></h3>
             <p class="role">Plaksha University</p>
           </div>
         </div>
         <div class="person">
           <img src="assets/people/santosh_kumar_choudhary.jpg" alt="Prof. Santosh Kumar Choudhary" width="480" height="480" loading="lazy">
           <div>
-            <h3>Prof. Santosh Kumar Choudhary</h3>
+            <h3><a href="https://www.manipal.edu/faculty/santosh-kumar-choudhary" target="_blank" rel="noopener">Prof. Santosh Kumar Choudhary</a></h3>
             <p class="role">Manipal Academy of Higher Education</p>
           </div>
         </div>
@@ -676,7 +687,7 @@
         <div class="person">
           <img src="assets/people/ravi_prakash.jpg" alt="Prof. Ravi Prakash" width="104" height="104" loading="lazy">
           <div>
-            <h3>Prof. Ravi Prakash</h3>
+            <h3><a href="https://hiro.cps.iisc.ac.in/people/drraviprakash/" target="_blank" rel="noopener">Prof. Ravi Prakash</a></h3>
             <p class="role">Dept. of Cyber-Physical Systems<br>IISc</p>
           </div>
         </div>
@@ -684,7 +695,7 @@
         <div class="person">
           <img src="assets/people/pushpak_jagtap.png" alt="Prof. Pushpak Jagtap" width="104" height="104" loading="lazy">
           <div>
-            <h3>Prof. Pushpak Jagtap</h3>
+            <h3><a href="https://cps.iisc.ac.in/naxly_team/pushpak-jagtap/" target="_blank" rel="noopener">Prof. Pushpak Jagtap</a></h3>
             <p class="role">Dept. of Cyber-Physical Systems<br>IISc</p>
           </div>
         </div>
@@ -712,26 +723,26 @@
       </p>
       <p class="subhead first">Diamond sponsor</p>
       <div class="tier diamond">
-        <div class="sponsor">
+        <a class="sponsor" href="https://www.artpark.in/" target="_blank" rel="noopener">
           <img src="assets/logos/artpark.png" alt="ARTPARK, AI &amp; Robotics Technology Park, I-Hub at IISc" width="2500" height="551" loading="lazy">
-        </div>
+        </a>
       </div>
 
       <p class="subhead">Platinum sponsors</p>
       <div class="tier platinum">
-        <div class="sponsor">
+        <a class="sponsor" href="https://abcmc.iisc.ac.in/" target="_blank" rel="noopener">
           <img src="assets/logos/abcmc.png" alt="Axis Bank Centre for Mathematics &amp; Computing, IISc" width="1178" height="438" loading="lazy">
-        </div>
-        <div class="sponsor">
+        </a>
+        <a class="sponsor" href="https://controlsociety.org/" target="_blank" rel="noopener">
           <img src="assets/logos/control_society_logo.png" alt="The Control Society" width="130" height="98" loading="lazy">
-        </div>
+        </a>
       </div>
 
       <p class="subhead">Gold sponsor</p>
       <div class="tier gold">
-        <div class="sponsor">
+        <a class="sponsor" href="https://www.tcs.com/what-we-do/research" target="_blank" rel="noopener">
           <img src="assets/logos/tcsr.png" alt="TCS Research" width="1534" height="393" loading="lazy">
-        </div>
+        </a>
       </div>
     </div>
   </section>
@@ -741,7 +752,7 @@
       <h2>Participating institutes</h2>
       <p class="prose">
         CoRAL 2026 is hosted by the <strong><a href="https://cps.iisc.ac.in" target="_blank" rel="noopener">Department of Cyber-Physical Systems</a></strong>
-        at <strong>IISc, Bengaluru</strong>, with researchers from the
+        at <strong><a href="https://www.iisc.ac.in/" target="_blank" rel="noopener">IISc, Bengaluru</a></strong>, with researchers from the
         following institutes taking part.
       </p>
       <div class="logo-grid">
@@ -750,39 +761,39 @@
             <img src="assets/logos/iisc.jpg" alt="IISc logo" width="2400" height="2400" loading="lazy">
             <img src="assets/logos/cps.png" alt="Department of Cyber-Physical Systems logo" width="280" height="280" loading="lazy">
           </div>
-          <div class="n">IISc<span class="t">Host &middot; CPS</span></div>
+          <div class="n"><a href="https://www.iisc.ac.in/" target="_blank" rel="noopener">IISc</a><span class="t">Host &middot; CPS</span></div>
         </div>
         <div class="logo-card">
           <img src="assets/logos/iitb.svg" alt="IIT Bombay logo" loading="lazy">
-          <div class="n">IIT Bombay</div>
+          <div class="n"><a href="https://www.iitb.ac.in/" target="_blank" rel="noopener">IIT Bombay</a></div>
         </div>
         <div class="logo-card">
           <img src="assets/logos/iitd.webp" alt="IIT Delhi logo" loading="lazy">
-          <div class="n">IIT Delhi</div>
+          <div class="n"><a href="https://home.iitd.ac.in/" target="_blank" rel="noopener">IIT Delhi</a></div>
         </div>
         <div class="logo-card">
           <img src="assets/logos/iitm.svg" alt="IIT Madras logo" loading="lazy">
-          <div class="n">IIT Madras</div>
+          <div class="n"><a href="https://www.iitm.ac.in/" target="_blank" rel="noopener">IIT Madras</a></div>
         </div>
         <div class="logo-card">
           <img src="assets/logos/iitk.svg" alt="IIT Kanpur logo" loading="lazy">
-          <div class="n">IIT Kanpur</div>
+          <div class="n"><a href="https://www.iitk.ac.in/" target="_blank" rel="noopener">IIT Kanpur</a></div>
         </div>
         <div class="logo-card">
           <img src="assets/logos/iitgn.svg" alt="IIT Gandhinagar logo" loading="lazy">
-          <div class="n">IIT Gandhinagar</div>
+          <div class="n"><a href="https://iitgn.ac.in/" target="_blank" rel="noopener">IIT Gandhinagar</a></div>
         </div>
         <div class="logo-card">
           <img src="assets/logos/iitmandi.jpg" alt="IIT Mandi logo" loading="lazy">
-          <div class="n">IIT Mandi</div>
+          <div class="n"><a href="https://iitmandi.ac.in/" target="_blank" rel="noopener">IIT Mandi</a></div>
         </div>
         <div class="logo-card">
           <img src="assets/logos/iitjammu.png" alt="IIT Jammu logo" loading="lazy">
-          <div class="n">IIT Jammu</div>
+          <div class="n"><a href="https://www.iitjammu.ac.in/" target="_blank" rel="noopener">IIT Jammu</a></div>
         </div>
         <div class="logo-card">
           <img src="assets/logos/iitrpr.png" alt="IIT Ropar logo" loading="lazy">
-          <div class="n">IIT Ropar</div>
+          <div class="n"><a href="https://www.iitrpr.ac.in/" target="_blank" rel="noopener">IIT Ropar</a></div>
         </div>
       </div>
     </div>
@@ -793,6 +804,7 @@
 <footer>
   <div class="wrap">
     <p>CoRAL 2026 - Workshop on Control, Robotics, Autonomy and Learning</p>
+    <p>Hosted by the <a href="https://cps.iisc.ac.in/" target="_blank" rel="noopener">Department of Cyber-Physical Systems</a>, <a href="https://www.iisc.ac.in/" target="_blank" rel="noopener">IISc, Bengaluru</a></p>
     <p><a href="mailto:coralworkshop.official@gmail.com">coralworkshop.official@gmail.com</a></p>
   </div>
 </footer>
